@@ -10,3 +10,8 @@ Welcome to the CRGit wiki!
 - untracked files
 - git commit -am "..", add+commit
 - staging = add
+
+# PR
+- approve
+- Request changes
+- Comment
